@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  /* Yale Blue - Primary Color */
+  --color-yale-50: #e8eef5;
+  --color-yale-100: #c6d5e6;
+  --color-yale-200: #a0bad6;
+  --color-yale-300: #799fc6;
+  --color-yale-400: #5d8bba;
+  --color-yale-500: #4299e1;
+  --color-yale-600: #264567;
+  --color-yale-700: #1e3a56;
+  --color-yale-800: #162f45;
+  --color-yale-900: #1a365d;
+
+  /* Primary alias for yale */
+  --color-primary-50: #e8eef5;
+  --color-primary-100: #c6d5e6;
+  --color-primary-200: #a0bad6;
+  --color-primary-300: #799fc6;
+  --color-primary-400: #5d8bba;
+  --color-primary-500: #4299e1;
+  --color-primary-600: #264567;
+  --color-primary-700: #1e3a56;
+  --color-primary-800: #162f45;
+  --color-primary-900: #1a365d;
+
+  /* Blue Bell */
+  --color-bluebell-50: #e6f4fd;
+  --color-bluebell-100: #b8e2f9;
+  --color-bluebell-200: #8ad0f5;
+  --color-bluebell-300: #5cbef1;
+  --color-bluebell-400: #4299e1;
+  --color-bluebell-500: #3182ce;
+  --color-bluebell-600: #2c5aa0;
+  --color-bluebell-700: #264373;
+  --color-bluebell-800: #1a2d46;
+  --color-bluebell-900: #0e1619;
+
+  /* Cyan */
+  --color-cyan-50: #e6f7f5;
+  --color-cyan-100: #b3e8e4;
+  --color-cyan-200: #80d9d2;
+  --color-cyan-300: #4dcac0;
+  --color-cyan-400: #319795;
+  --color-cyan-500: #2c7a7b;
+  --color-cyan-600: #285e61;
+  --color-cyan-700: #234e52;
+  --color-cyan-800: #1d4044;
+  --color-cyan-900: #183238;
+
+  /* Shamrock Green */
+  --color-shamrock-50: #e8f5f0;
+  --color-shamrock-100: #c0e4d5;
+  --color-shamrock-200: #97d3b9;
+  --color-shamrock-300: #6ec29d;
+  --color-shamrock-400: #4db487;
+  --color-shamrock-500: #38a169;
+  --color-shamrock-600: #2f855a;
+  --color-shamrock-700: #276749;
+  --color-shamrock-800: #22543d;
+  --color-shamrock-900: #1c4532;
+
+  /* Chocolate Orange */
+  --color-chocolate-50: #fef3ec;
+  --color-chocolate-100: #fcdcc5;
+  --color-chocolate-200: #fac59e;
+  --color-chocolate-300: #f8ae77;
+  --color-chocolate-400: #f69d5a;
+  --color-chocolate-500: #dd6b20;
+  --color-chocolate-600: #c05621;
+  --color-chocolate-700: #9c4221;
+  --color-chocolate-800: #7b341e;
+  --color-chocolate-900: #652b19;
+
+  /* Oxford Navy */
+  --color-oxford-50: #e6e8eb;
+  --color-oxford-100: #bdc3c9;
+  --color-oxford-200: #8f9aa7;
+  --color-oxford-300: #617185;
+  --color-oxford-400: #3f526a;
+  --color-oxford-500: #1a365d;
+  --color-oxford-600: #172f52;
+  --color-oxford-700: #132645;
+  --color-oxford-800: #0f1e38;
+  --color-oxford-900: #0a1423;
+
+  /* Utility colors */
+  --color-success-50: #e8f5f0;
+  --color-success-500: #38a169;
+  --color-success-600: #2f855a;
+  
+  --color-warning-50: #fef3ec;
+  --color-warning-500: #dd6b20;
+  --color-warning-600: #c05621;
+  
+  --color-error-50: #fee;
+  --color-error-500: #dc2626;
+  --color-error-600: #b91c1c;
+}
